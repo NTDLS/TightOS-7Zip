@@ -1,1 +1,7 @@
+version:
+  number: 1.0.0
+  name: "7Zip"
+  publisher: "NetworkDLS"
+  description: "7-Zip."
+  url: "https://github.com/NTDLS/TediOS-7Zip"
 icon: [Icons/7Zip_16.png, Icons/7Zip_32.png]
