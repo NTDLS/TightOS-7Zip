@@ -1,7 +1,7 @@
 # 7-Zip
 
 Opens, extracts and makes `.7z` and `.zip` archives. It also extracts `.xz`, `.lzma` and split (`.001`) files. It is installed with its setup,
-`7Zip-Setup.bxe`, and removed with [Add / Remove Programs](Applications.md#addremove). TediOS has no archive functions of its own without it.
+`7Zip-Setup.bxe`, and removed with [Add / Remove Programs](Applications.md#addremove). TightOS has no archive functions of its own without it.
 
 ## In Explore and on the desktop
 

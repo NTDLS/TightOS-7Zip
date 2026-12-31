@@ -9,7 +9,7 @@
     "warnings": false,
     "defines": [
       "Z7_PROG_VARIANT_R",
-      "TEDIOS_DRIVE_PATHS"
+      "TIGHTOS_DRIVE_PATHS"
     ]
   },
   "linker": {

@@ -599,7 +599,7 @@ static unsigned GetNumPrefixParts(const UStringVector &pathParts)
 
   #else
   
-  #ifdef TEDIOS_DRIVE_PATHS	//Changed for TediOS: "C:" is a prefix, like the root.
+  #ifdef TIGHTOS_DRIVE_PATHS	//Changed for TightOS: "C:" is a prefix, like the root.
   if (pathParts[0].Len() == 2 && pathParts[0][1] == ':')
     return 1;
   #endif

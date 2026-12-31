@@ -199,7 +199,7 @@ protected:
 
 	virtual void OnAbout(Component *pSender)
 	{
-		MessageBox::Show(this, "7-Zip for TediOS.\n\n.7z archives are handled by the LZMA SDK 26.06 by Igor Pavlov, which is in the public domain. "
+		MessageBox::Show(this, "7-Zip for TightOS.\n\n.7z archives are handled by the LZMA SDK 26.06 by Igor Pavlov, which is in the public domain. "
 			"www.7-zip.org", "About 7-Zip", MB_OK, ICON_INFORMATION);
 	}
 

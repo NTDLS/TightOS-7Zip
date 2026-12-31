@@ -46,7 +46,7 @@ class FString;
               /Zc:wchar_t is on by default
 */
 
-#if defined(_WIN32) || defined(TEDIOS_DRIVE_PATHS)	//Changed for TediOS.
+#if defined(_WIN32) || defined(TIGHTOS_DRIVE_PATHS)	//Changed for TightOS.
 #define IS_PATH_SEPAR(c) ((c) == '\\' || (c) == '/')
 #else
 #define IS_PATH_SEPAR(c) ((c) == CHAR_PATH_SEPARATOR)

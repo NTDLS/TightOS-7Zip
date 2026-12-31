@@ -3,7 +3,7 @@
 #define _SEVENZIP_ARCHIVE_H_
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 /*
-    An archive: what is in it, extracting and adding. A .zip file is read and written by the Zip library of TediOS. Everything else is
+    An archive: what is in it, extracting and adding. A .zip file is read and written by the Zip library of TightOS. Everything else is
         handled by the command line of 7-Zip, 7z.bxe, which is started for each step.
 
     The steps can take long: they run in the thread of a FileJob, so they ask nothing and report what goes wrong to that.

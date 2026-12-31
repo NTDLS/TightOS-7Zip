@@ -4,4 +4,4 @@ version:
   name: "7z"
   publisher: "NetworkDLS"
   description: "Makes and opens 7z and zip archives."
-  url: "https://github.com/NTDLS/TediOS-7Zip"
+  url: "https://github.com/NTDLS/TightOS-7Zip"

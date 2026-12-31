@@ -414,7 +414,7 @@ unsigned GetRootPrefixSize_WINDOWS(const wchar_t *s) throw()
 
 #ifndef _WIN32
 
-#ifdef TEDIOS_DRIVE_PATHS	//Changed for TediOS: "C:" starts a complete path too.
+#ifdef TIGHTOS_DRIVE_PATHS	//Changed for TightOS: "C:" starts a complete path too.
 static unsigned RootSize(const wchar_t *s) { return IS_SEPAR(s[0]) ? 1 : (IS_LETTER_CHAR(s[0]) && s[1] == ':') ? (IS_SEPAR(s[2]) ? 3 : 2) : 0; }
 #else
 static unsigned RootSize(const wchar_t *s) { return IS_SEPAR(s[0]) ? 1 : 0; }

@@ -14,7 +14,7 @@
 //What it prints, one line at a time. A percentage that it overwrites in place is a line too.
 typedef void (*LINE)(void *pUser, const char *sLine);
 
-//Next to this application, or in the directory above it, where a build of TediOS has it.
+//Next to this application, or in the directory above it, where a build of TightOS has it.
 static bool Find7z(char *sOut)
 {
 	char sDirectory[APPLICATION_MAX_PATH];
