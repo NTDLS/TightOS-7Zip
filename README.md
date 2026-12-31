@@ -1,6 +1,10 @@
 # TediOS: 7-Zip
 
-7-Zip for TediOS: the command line `7z` of the LZMA SDK, and an application with forms for `.7z` and `.zip`. It is installed with a setup.
+Port of 7-Zip for the [TediOS](https://github.com/NTDLS/TediOS-System), operating system.
+
+It includes command line `7z`, and a UI application for `.7z` and `.zip`.
+
+## Builing
 
 This needs the repository `TediOS-System` next to it, or wherever the environment variable `TEDIOS_SYSTEM` says.
 
