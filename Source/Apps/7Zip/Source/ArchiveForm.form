@@ -1,0 +1,93 @@
+Text: 7-Zip
+ClientSize: [640, 420]
+MinimumSize: [420, 240]
+Controls:
+  Menu:
+    Type: MainMenu
+    Items:
+      FileMenu:
+        Text: "&File"
+        Opening: OnMenuOpening
+        Items:
+          NewItem:
+            Text: "&New archive..."
+            Shortcut: Ctrl+N
+            Click: OnNew
+          OpenItem:
+            Text: "&Open..."
+            Shortcut: Ctrl+O
+            Click: OnOpen
+          Separator1:
+            Type: Separator
+          ExitItem:
+            Text: E&xit
+            Click: OnExit
+      CommandsMenu:
+        Text: "&Commands"
+        Opening: OnMenuOpening
+        Items:
+          AddItem:
+            Text: "&Add files..."
+            Click: OnAdd
+          ExtractItem:
+            Text: "&Extract..."
+            Shortcut: Ctrl+E
+            Click: OnExtract
+          TestItem:
+            Text: "&Test"
+            Click: OnTest
+          Separator2:
+            Type: Separator
+          UpItem:
+            Text: "&Up one directory"
+            Click: OnUp
+      HelpMenu:
+        Text: "&Help"
+        Items:
+          AboutItem:
+            Text: "&About 7-Zip"
+            Click: OnAbout
+  Bar:
+    Type: ToolBar
+    Location: [0, 22]
+    Size: [640, 28]
+    Anchor: [Left, Top, Right]
+    Buttons:
+      OpenButton:
+        Icon: Icons/Open_16.png
+        Text: Open
+        Hint: Open an archive (Ctrl+O)
+        Click: OnOpen
+      AddButton:
+        Icon: Icons/Add_16.png
+        Text: Add
+        Hint: Add files to the archive
+        Click: OnAdd
+      ExtractButton:
+        Icon: Icons/Extract_16.png
+        Text: Extract
+        Hint: Extract what is selected, or everything (Ctrl+E)
+        Click: OnExtract
+      TestButton:
+        Icon: Icons/Test_16.png
+        Text: Test
+        Hint: Check the archive
+        Click: OnTest
+      UpButton:
+        Icon: Icons/Up_16.png
+        Hint: Up one directory
+        Click: OnUp
+  Place:
+    Type: Label
+    AutoSize: false
+    Location: [8, 54]
+    Size: [624, 18]
+    Anchor: [Left, Top, Right]
+  List:
+    Type: ListView
+    Location: [0, 74]
+    Size: [640, 324]
+    Anchor: [Left, Top, Right, Bottom]
+    RowActivated: OnActivated
+  Status:
+    Type: StatusBar

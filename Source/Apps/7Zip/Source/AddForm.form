@@ -1,0 +1,47 @@
+Text: Add to archive
+ClientSize: [420, 176]
+Controls:
+  NameLabel:
+    Type: Label
+    Location: [12, 15]
+    Text: "Archive name:"
+  ArchiveName:
+    Type: TextBox
+    Location: [132, 12]
+    Size: [276, 22]
+  FormatLabel:
+    Type: Label
+    Location: [12, 45]
+    Text: "Format:"
+  Format:
+    Type: ComboBox
+    Location: [132, 42]
+    Size: [140, 22]
+  LevelLabel:
+    Type: Label
+    Location: [12, 75]
+    Text: "Compression level:"
+  Level:
+    Type: ComboBox
+    Location: [132, 72]
+    Size: [140, 22]
+  PasswordLabel:
+    Type: Label
+    Location: [12, 105]
+    Text: "Password:"
+  Password:
+    Type: TextBox
+    Location: [132, 102]
+    Size: [140, 22]
+  Ok:
+    Type: Button
+    Location: [244, 140]
+    Size: [78, 26]
+    Text: OK
+    Click: OnOk
+  Cancel:
+    Type: Button
+    Location: [330, 140]
+    Size: [78, 26]
+    Text: Cancel
+    Click: OnCancel

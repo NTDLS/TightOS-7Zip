@@ -1,0 +1,44 @@
+# 7-Zip, for .7z and .zip archives. Build.bat makes it.
+name: 7Zip
+version: 26.06
+publisher: NTDLS
+website: https://www.7-zip.org
+requires: 1.2
+icon: [..\Source\Apps\7Zip\Source\Icons\7Zip_16.png, ..\Source\Apps\7Zip\Source\Icons\7Zip_32.png]
+
+files:
+  - from: ..\FileSystem\Apps\7Zip\7Zip.bxe
+  # The command line, which 7Zip.bxe uses for .7z.
+  - from: ..\FileSystem\Apps\7z.bxe
+  # The icons of the archives.
+  - from: ..\Source\Apps\7Zip\Source\Icons\7Zip_16.png
+    to: Icons
+  - from: ..\Source\Apps\7Zip\Source\Icons\7Zip_32.png
+    to: Icons
+  - from: ..\FileSystem\Documentation\Guide\7Zip.md
+    to: \Documentation\Guide
+
+shortcuts:
+  task_menu:
+    - { name: 7-Zip, application: 7Zip.bxe }
+
+associations:
+  - extensions: [7z, zip, xz, lzma]
+    application: 7Zip.bxe
+    icon: [Icons\7Zip_16.png, Icons\7Zip_32.png]
+
+# For 7z in the shell.
+path: true
+
+context_menu:
+  # The menu of a right click.
+  - { text: 'Extract &here', menu: '7-Zip', application: 7Zip.bxe, for: [file], extensions: [7z, zip, xz, lzma, 001], arguments: '/extract /into {directory} {files}' }
+  - { text: 'Extract to its own &directory', menu: '7-Zip', application: 7Zip.bxe, for: [file], extensions: [7z, zip, xz, lzma, 001], arguments: '/extract /folder /into {directory} {files}' }
+  - { text: 'Extract &to...', menu: '7-Zip', application: 7Zip.bxe, for: [file], extensions: [7z, zip, xz, lzma, 001], arguments: '/extract /ask {files}' }
+  - { text: 'Add to &zip...', menu: '7-Zip', application: 7Zip.bxe, for: [file, directory], arguments: '/add zip {files}' }
+  - { text: 'Add to &7z...', menu: '7-Zip', application: 7Zip.bxe, for: [file, directory], arguments: '/add 7z {files}' }
+  # The menu after a drag with the right button. {directory} is where it was dropped.
+  - { text: 'Extract &here', menu: '7-Zip', application: 7Zip.bxe, for: [file], extensions: [7z, zip, xz, lzma, 001], drag: true, arguments: '/extract /into {directory} {files}' }
+  - { text: 'Extract to its own &directory here', menu: '7-Zip', application: 7Zip.bxe, for: [file], extensions: [7z, zip, xz, lzma, 001], drag: true, arguments: '/extract /folder /into {directory} {files}' }
+  - { text: 'Add to &zip here...', menu: '7-Zip', application: 7Zip.bxe, for: [file, directory], drag: true, arguments: '/add zip /into {directory} {files}' }
+  - { text: 'Add to &7z here...', menu: '7-Zip', application: 7Zip.bxe, for: [file, directory], drag: true, arguments: '/add 7z /into {directory} {files}' }

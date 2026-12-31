@@ -1,0 +1,25 @@
+{
+  "name": "7Zip",
+  "system": true,
+  "compiler": {
+    "standard": "gnu++98",
+    "warnings": false
+  },
+  "linker": {
+    "libraries": ["Forms", "Imaging", "Fonts", "Text", "Associations", "FileTools", "Trash", "Zip", "Zlib"]
+  },
+  "configurations": [
+    {
+      "name": "Debug",
+      "output": "../../../Obj/Debug/FileSystem/Apps/7Zip/7Zip.bxe",
+      "optimize": "none",
+      "debug": true
+    },
+    {
+      "name": "Release",
+      "output": "../../../FileSystem/Apps/7Zip/7Zip.bxe",
+      "optimize": "speed",
+      "debug": false
+    }
+  ]
+}
