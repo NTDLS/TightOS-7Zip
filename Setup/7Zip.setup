@@ -18,6 +18,9 @@ files:
   - from: ..\FileSystem\Documentation\Guide\7Zip.md
     to: \Documentation\Guide
 
+# What the last page of the setup offers to start.
+run_after: 7Zip.bxe
+
 shortcuts:
   task_menu:
     - { name: 7-Zip, application: 7Zip.bxe }
